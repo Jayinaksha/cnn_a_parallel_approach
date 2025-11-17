@@ -34,7 +34,7 @@ Additionally, the project features a "Minimum Hardware" application example: a *
 ## Theory of Operation
 
 ### 1. The MAC Unit
-The core operation is $ACC = ACC + (A \times B)$.
+The core operation is ACC = ACC + (A X B).
 1.  **Multiplier:** Inputs A and B are processed by the Wallace Tree logic to produce a 32-bit Product.
 2.  **Extension:** The 32-bit product is zero-extended to 33 bits.
 3.  **Adder:** The 33-bit CLA adds the extended product to the current Accumulator value.
