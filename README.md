@@ -1,7 +1,7 @@
 # 16-bit High-Speed MAC Unit & Image Convolution Engine
 
 ## Overview
-This project implements an optimized, gate-level **16-bit Multiply-Accumulate (MAC) Unit** in Verilog HDL. The design prioritizes high-speed operation and low latency by utilizing advanced arithmetic architectures: a **Wallace Tree Multiplier** for partial product reduction and a **Hierarchical Carry-Lookahead Adder (CLA)** for accumulation.
+This project implements an optimized, gate-level **16-bit Multiply-Accumulate (MAC) Unit** in Verilog HDL. The design prioritizes high-speed operation and low latency by utilizing advanced arithmetic architectures: a **Wallace Tree Multiplier** and a **Carry-Lookahead Adder (CLA)** for accumulation.
 
 Additionally, the project features a "Minimum Hardware" application example: a **2D Image Convolution Engine**. This engine demonstrates resource sharing by performing a 3x3 convolution operation using a single MAC instance sequentially, rather than consuming nine separate multipliers.
 
