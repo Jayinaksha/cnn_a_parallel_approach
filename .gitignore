@@ -1,0 +1,8 @@
+# Ignore the messy Vivado project folders
+16_bit_MAC/
+cnn_mac/
+
+# Ignore other temporary system files
+*.log
+*.jou
+.DS_Store
