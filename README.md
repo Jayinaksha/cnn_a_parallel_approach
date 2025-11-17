@@ -29,7 +29,7 @@ Additionally, the project features a "Minimum Hardware" application example: a *
 
 ### Simulation Files (`/sim`)
 * **`tb_convolution_engine.v`**: The main testbench. It feeds a flattened 9-pixel vector into the engine and verifies the accumulated result against the expected mathematical value.
-* **`mac_unit_tb.v`**: (Optional) Unit test for the standalone MAC.
+* **`mac_unit_tb.v`**: Unit test for the standalone MAC.
 
 ## Theory of Operation
 
